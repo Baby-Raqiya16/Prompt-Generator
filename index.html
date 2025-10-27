@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptSmith 🧠</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 PromptSmith</h1>
+    <input type="text" id="goalInput" placeholder="What do you want the AI to do?" />
+    <select id="toneSelect">
+      <option value="">Choose a tone</option>
+      <option value="funny">😂 Funny</option>
+      <option value="poetic">🌸 Poetic</option>
+      <option value="cinematic">🎬 Cinematic</option>
+      <option value="chaotic">🌀 Chaotic</option>
+      <option value="serious">📚 Serious</option>
+    </select>
+    <button onclick="buildPrompt()">Build Prompt</button>
+    <div id="outputBox"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
